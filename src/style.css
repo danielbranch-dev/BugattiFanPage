@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Tektur", cursive;
+  font-weight: 25;
+}
+.banner {
+  width: 100%;
+  height: 100vh;
+  /*background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0,0,0,0.25)),url(bugatti.jpg);*/
+  background-size: cover;
+  background-position: center;
+}
+.navbar {
+  width: 100%;
+  margin: auto;
+  padding: 25px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  width: 120px;
+  cursor: pointer;
+}
+.navbar ul li {
+  list-style: none;
+  display: inline-block;
+  margin: 0 20px;
+  position: relative;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #cccccc;
+  text-transform: uppercase;
+}
+.navbar ul li::after {
+  content: "";
+  height: 3px;
+  width: 0%;
+  background: #cccccc;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.25s;
+}
+.navbar ul li:hover::after {
+  width: 100%;
+}
+.content {
+  width: 100%;
+  position: absolute;
+  top: 75%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #cccccc;
+}
+.content h1 {
+  font-size: 60px;
+  margin-top: 100px;
+  width: 50%;
+  margin: auto;
+  padding: 50px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform: translateY(-100%);
+  color: #dfdede;
+  transition: 0.25s;
+}
+.content h1:hover {
+  -webkit-text-stroke: 2px #dfdede;
+  color: transparent;
+}
+.content p {
+  margin: 20px auto;
+  font-weight: 100;
+  line-height: 25px;
+  transform: translateY(+25%);
+}
+
+button {
+  width: 200px;
+  padding: 15px 0;
+  text-align: center;
+  margin: 20px 10px;
+  border-radius: 25px;
+  font-weight: bold;
+  border: 2px solid #ff0000;
+  background: transparent;
+  color: #000000;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+span {
+  background: #ff0000;
+  height: 100%;
+  width: 0;
+  border-radius: 25px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  transition: 0.5s;
+}
+button:hover span {
+  width: 100%;
+}
+button:hover {
+  border: none;
+}
+
+/*---- Chiron300 -----*/
+
+.Chiron300 {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+}
+.Chiron300 h2 {
+  font-size: 45px;
+  font-weight: 600;
+  font: bold;
+}
+.Chiron300 p {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 22px;
+  padding: 10px;
+}
+.b2image {
+  width: 100%;
+  height: 100vh;
+  /*--background-image: url(bugatti2.jpg);--*/
+  background-size: cover;
+  background-position: center;
+}
+.column {
+  flex-basis: 31%;
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 5%;
+  padding: 20px 12px;
+  box-sizing: border-box;
+  transition: 0.5s;
+}
+.column:hover {
+  box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.2);
+}
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.row2 {
+  margin-top: 5%;
+  justify-content: space-between;
+}
+.row2 h3 {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px 0;
+  font-size: 30px;
+}
+.speedometer {
+  font-family: "Orbitron", sans-serif;
+  width: 100%;
+  height: 100%;
+  font-size: 100px;
+  font-weight: 20;
+}
+.consumption {
+  font-size: 30px;
+  font-weight: 600;
+  font: bold;
+  transform: translateY(+25%);
+}
+.back-video {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -3;
+}
+
+@media (min-aspect-ratio: 16/9) {
+  .back-video {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-aspect-ratio: 16/9) {
+  .back-video {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ✅ Fixes for React version */
+.car-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.speedometer-img {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.row2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 250px;
+  max-width: 32%;
+}
